@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Platform</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <!-- Header with Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#donate">Donate</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#registration">Registration</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="herosection">
+        <div class="welcome">
+            <p>Welcome to Our Donation Platform</p>
+        </div>
+        <div class="bg-img">
+            <!-- Blood Donation -->
+            <div class="box">
+                <h2>Blood Donation</h2>
+                <div class="box-img" style="background-image: url('box1-img.webp');"></div>
+                <a href="https://www.redcross.org/" class="button" target="_blank">Donate Blood</a>
+            </div>
+            <!-- Organ Donation -->
+             <div class="box">
+                <h2>Organ Donation</h2>
+                <div class="box-img" style="background-image: url('box2-img.jpg');"></div>
+                <a href="https://www.organdonor.gov/" class="button" target="_blank">Become a Donor</a>
+            </div> 
+            <!-- Sperm Donation -->
+            <div class="box">
+                <h2>Sperm Donation</h2>
+                <div class="box-img" style="background-image: url('box3-img.webp');"></div>
+                <a href="https://www.spermbank.com/" class="button" target="_blank">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+     <section id="donate" class="section">
+        <h2>Donate Now</h2>
+        <p>Make a difference by contributing to blood, organ, or sperm donation programs. Every donation counts!</p>
+        <a href="https://www.donationplatform.com" class="button" target="_blank">Donate Today</a>
+    </section> 
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>We are a platform dedicated to raising awareness and facilitating blood, organ, and sperm donations. Our mission is to save lives and spread hope.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:info@donationplatform.com">info@donationplatform.com</a></p>
+        <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+        <p>Address: 123 Donation Lane, City, Country</p>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="section">
+        <h2>Registration</h2>
+        <p>Join our mission today! Register to become a donor and help save lives.</p>
+        <form action="#" method="POST">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+
+            <label for="donation-type">Type of Donation:</label><br>
+            <select id="donation-type" name="donation-type" required>
+                <option value="blood">Blood Donation</option>
+                <option value="organ">Organ Donation</option>
+                <option value="sperm">Sperm Donation</option>
+            </select><br>
+
+            <button type="submit" class="button">Register</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Donation Platform | All Rights Reserved</p>
+    </footer>
+</body>
+
+</html>
